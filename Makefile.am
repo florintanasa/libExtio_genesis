@@ -17,5 +17,5 @@ libextio_genesis_la_SOURCES = \
 
 noinst_PROGRAMS = test
 test_SOURCES = main.cpp
-test_LDADD = .libs/libextio_genesis.la
+test_LDADD = libextio_genesis.la
 
